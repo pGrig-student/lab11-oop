@@ -22,3 +22,4 @@ public class Springv2lab11Application {
         };
     }
 }
+
